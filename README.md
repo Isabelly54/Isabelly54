@@ -1,16 +1,27 @@
-## Hi there 👋
+### Olá, eu sou a Isabelly 👋
 
-<!--
-**Isabelly54/Isabelly54** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estagiária em **Engenharia de Analytics**, atuando na transformação de dados brutos em métricas confiáveis e painéis gerenciais para apoiar a tomada de decisão.
 
-Here are some ideas to get you started:
+Tenho foco na construção de fluxos analíticos, modelagem em SQL e visualização de dados em ambiente nuvem, aliando rigor técnico à visão de negócios.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Stack Técnica & Ferramentas
+
+* **Ecossistema AWS & Dados:** AWS Athena, AWS Glue, SQL (agregações, modelagem analítica, window functions e validação de volumetria)
+* **Visualização & BI:** Amazon QuickSight, Excel (Power Query / Linguagem M) e Power BI
+* **Fundamentos Analíticos:** Estatística Aplicada, Controle de Qualidade de Dados e Gestão de Custos
+* **Em aprendizado:** Python (fundamentos de análise e manipulação de dados)
+
+---
+
+### 📌 Projeto em Destaque
+
+* **[Nome do Seu Projeto Principal]((https://github.com/Isabelly54/Dashboard-Analise-de-Desempenho))** — *Análise ponta a ponta (Excel, MySQL e Power BI) com dados públicos do Banco Central para mapear a transição entre DOC e PIX, hábitos de parcelamento no crédito e volume por canal de atendimento.*
+
+---
+
+### 📫 Contato
+
+* **LinkedIn:** [linkedin.com/in/seu-perfil]((https://www.linkedin.com/in/isabelly-gomes-330507378/))
+* **E-mail:** gomes.isabelly690@gmail.com
