@@ -17,7 +17,7 @@ Tenho foco na construção de fluxos analíticos, modelagem em SQL e visualizaç
 
 ### 📌 Projeto em Destaque
 
-* **[Nome do Seu Projeto Principal]((https://github.com/Isabelly54/Dashboard-Analise-de-Desempenho))** — *Análise ponta a ponta (Excel, MySQL e Power BI) com dados públicos do Banco Central para mapear a transição entre DOC e PIX, hábitos de parcelamento no crédito e volume por canal de atendimento.*
+* **[Analise de Desempenho dos Instrumento de Pagamento do Bacen]((https://github.com/Isabelly54/Dashboard-Analise-de-Desempenho))** — *Análise ponta a ponta (Excel, MySQL e Power BI) com dados públicos do Banco Central para mapear a transição entre DOC e PIX, hábitos de parcelamento no crédito e volume por canal de atendimento.*
 
 ---
 
